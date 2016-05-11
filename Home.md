@@ -9,9 +9,10 @@ So if youre looking at the main function at the bottom of the script wanted to p
 
 then you would need to add the premises to the root node: 
 
-
-        formulasTest.add("~(P<Q)");
-        formulasTest.add("~(P<~Q)");
+```java
+formulasTest.add("~(P<Q)");
+formulasTest.add("~(P<~Q)");
+```
 
 
 ### General idea:
